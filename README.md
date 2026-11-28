@@ -37,7 +37,7 @@ Logic and mathematics track reality for the same reason. Every physical thing is
 # The Physical Configuration Predicate
 
 **P(x)** holds if and only if every state and every transition in \( x \) is physical.
-
+P(x) <=> [For every s in S(x), Physical(s)] AND [For every t in T(x), Physical(t)]
 In other words: \( x \) is a physical configuration exactly when its states and transitions never leave the physical.
 
 This follows from the law of identity.  
