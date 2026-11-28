@@ -44,7 +44,7 @@ P(x) ⇔ [∀s ∈ S(x): Physical(s)] ∧ [∀t ∈ T(x): Physical(t)]
 s= state,
 t = transition,
 T= collection of transtions,
-S = collection of states
+S = collection of states,
 physical = just a boolean function for is this physical: True or false
 In other words: \( x \) is a physical configuration exactly when its states and transitions never leave the physical.
 
