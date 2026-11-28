@@ -40,6 +40,11 @@ Logic and mathematics track reality for the same reason. Every physical thing is
 
 P(x) ⇔ [∀s ∈ S(x): Physical(s)] ∧ [∀t ∈ T(x): Physical(t)]
 
+
+s= state
+t = transition
+T= collection of transtions
+S = collection of states
 In other words: \( x \) is a physical configuration exactly when its states and transitions never leave the physical.
 
 This follows from the law of identity.  
