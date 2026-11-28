@@ -40,7 +40,7 @@ Logic and mathematics track reality for the same reason. Every physical thing is
 
 P(x) ⇔ [∀s ∈ S(x): Physical(s)] ∧ [∀t ∈ T(x): Physical(t)]
 
-
+x = The configuration being evaluated,
 s= state,
 t = transition,
 T= collection of transtions,
